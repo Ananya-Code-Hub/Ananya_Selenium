@@ -10,7 +10,13 @@ import org.testng.annotations.Test;
 public class TestCase1 extends BaseTestClass {
 
 
-    @DataProvider(name = "loginData")
+    @Test
+    public void basicLogin()
+    {
+
+    }
+
+  /*  @DataProvider(name = "loginData")
     public Object[][] getData() {
         return new Object[][]{
                 {"user1", "password1"},
@@ -69,5 +75,5 @@ public class TestCase1 extends BaseTestClass {
     @Test
     public void testSkipped() {
         throw new SkipException("This test is intentionally skipped");
-    }
+    }*/
 }

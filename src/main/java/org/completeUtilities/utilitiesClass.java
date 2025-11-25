@@ -16,7 +16,6 @@ public class utilitiesClass extends BaseTestClass {
     public static String screenShotFolderName="";
     public static void captureScreenShot(String fileName)
     {
-        System.out.println(" Working is successful for failed screen shots");
         if(screenShotFolderName==null) {
             LocalDateTime myDateObj = LocalDateTime.now();
             DateTimeFormatter myFormatObj = DateTimeFormatter.ofPattern("ddMMyyyyHHmmss");
